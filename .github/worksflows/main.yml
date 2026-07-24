@@ -37,7 +37,7 @@ jobs:
 
       - name: Deploy to S3
         run: |
-          aws s3 sync ./dist s3://$tws-portfolio \
+          aws s3 sync ./dist s3://$tws-portfolio-026777907815-us-east-1-an \
             --delete
 
       - name: Invalidate Cache (Optional)
